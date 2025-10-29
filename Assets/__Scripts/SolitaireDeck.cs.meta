@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ca2dfdef177984ed5a16432781c5d903
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - sprites: {fileID: 11400000, guid: a47d9c1bd414f4029a11491da38fd486, type: 2}
+  - prefabCard: {fileID: 3761813920234238066, guid: bde0e3a52c37f4483972c845100c2340, type: 3}
+  - prefabSprite: {fileID: 3833557902077932250, guid: b641f53eb82b34c63a7141599d32b922, type: 3}
+  - deckAnchor: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

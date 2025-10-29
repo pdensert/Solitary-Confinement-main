@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 3533090251
+    locked: 0
+  - name: Stock
+    uniqueID: 1733245617
+    locked: 0
+  - name: Waste
+    uniqueID: 883439289
+    locked: 0
+  - name: Tableau
+    uniqueID: 476049027
+    locked: 0
+  - name: Foundation
+    uniqueID: 1343820567
+    locked: 0
+  - name: UI
+    uniqueID: 2554743287
+    locked: 0
